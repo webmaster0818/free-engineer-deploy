@@ -216,7 +216,7 @@
   </url>
   <url>
     <loc>https://freelancerengineers.com/workstyle/benefits-insurance/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -281,7 +281,7 @@
   <url><loc>https://freelancerengineers.com/useful/frontend-engineer-fukugyo/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/c-gengo-fukugyo/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/react-fukugyo/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freelancerengineers.com/useful/it-consultant-fukugyo/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://freelancerengineers.com/useful/it-consultant-fukugyo/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/laravel-fukugyo/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/rpa-fukugyo/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/javascript-fukugyo/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -291,7 +291,7 @@
   <url><loc>https://freelancerengineers.com/useful/typescript-fukugyo/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/cpp-fukugyo/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/test-engineer-fukugyo/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freelancerengineers.com/useful/pmo-freelance-agent/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://freelancerengineers.com/useful/pmo-freelance-agent/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/freelance-engineer-nenrei/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/50dai-freelance-engineer/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/40dai-freelance-engineer/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -300,7 +300,7 @@
   <url><loc>https://freelancerengineers.com/useful/yagou/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/denshi-choubo-hozon/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/kakutei-shinkoku-gensen-choshuhyo/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://freelancerengineers.com/useful/haigyo-todoke/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://freelancerengineers.com/useful/haigyo-todoke/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/fukugyo-kojin-jigyonushi/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/aoiro-shinkoku-kessansho/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://freelancerengineers.com/useful/furusato-nouzei-kojin-jigyonushi/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -410,7 +410,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://freelancerengineers.com/useful/incorporation/</loc><lastmod>2026-12-11</lastmod>
+    <loc>https://freelancerengineers.com/useful/incorporation/</loc><lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -670,15 +670,15 @@
     <priority>0.8</priority>
   </url>
   <url><loc>https://freelancerengineers.com/role/</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://freelancerengineers.com/role/data-engineer/</loc><lastmod>2026-10-27</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://freelancerengineers.com/role/qa-engineer/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://freelancerengineers.com/role/frontend-engineer/</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://freelancerengineers.com/role/backend-engineer/</loc><lastmod>2026-11-14</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://freelancerengineers.com/role/infrastructure-engineer/</loc><lastmod>2026-11-23</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://freelancerengineers.com/role/sre/</loc><lastmod>2026-11-01</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://freelancerengineers.com/role/mobile-engineer/</loc><lastmod>2026-11-14</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://freelancerengineers.com/role/fullstack-engineer/</loc><lastmod>2026-10-27</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
-  <url><loc>https://freelancerengineers.com/role/web-engineer/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://freelancerengineers.com/role/data-engineer/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://freelancerengineers.com/role/qa-engineer/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://freelancerengineers.com/role/frontend-engineer/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://freelancerengineers.com/role/backend-engineer/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://freelancerengineers.com/role/infrastructure-engineer/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://freelancerengineers.com/role/sre/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://freelancerengineers.com/role/mobile-engineer/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://freelancerengineers.com/role/fullstack-engineer/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://freelancerengineers.com/role/web-engineer/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://freelancerengineers.com/role/system-engineer/</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://freelancerengineers.com/role/data-scientist/</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://freelancerengineers.com/skill/csharp-dotnet/</loc><lastmod>2026-11-12</lastmod><priority>0.8</priority><changefreq>monthly</changefreq></url>
